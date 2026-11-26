@@ -1,0 +1,118 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #ececec;
+  font-family: Arial, Helvetica, sans-serif;
+  padding: 20px;
+}
+
+.card {
+  position: relative;
+  width: 540px;
+  height: 540px;
+  border-radius: 20px;
+  overflow: hidden;
+  background-color: #1a1b1e;
+}
+
+.card-bg {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.card-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to bottom,
+    rgba(0, 0, 0, 0.25) 0%,
+    rgba(0, 0, 0, 0.2) 55%,
+    rgba(0, 0, 0, 0.8) 100%
+  );
+}
+
+.badge {
+  position: absolute;
+  top: 28px;
+  left: 28px;
+  z-index: 2;
+  background-color: #d62828;
+  color: #ffffff;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.6px;
+  padding: 8px 14px;
+  border-radius: 6px;
+}
+
+.side-controls {
+  position: absolute;
+  top: 50%;
+  right: 22px;
+  transform: translateY(-50%);
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.control-btn {
+  width: 58px;
+  height: 58px;
+  border-radius: 14px;
+  font-size: 24px;
+  font-weight: 600;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.gear-btn {
+  background-color: #d62828;
+  color: #ffffff;
+  border: none;
+  font-size: 28px;
+}
+
+.letter-btn {
+  background-color: rgba(30, 30, 30, 0.45);
+  color: #e5e7eb;
+  border: 1.5px solid rgba(255, 255, 255, 0.55);
+}
+
+.connector {
+  width: 2px;
+  height: 22px;
+  background-color: rgba(255, 255, 255, 0.65);
+}
+
+.card-content {
+  position: absolute;
+  left: 28px;
+  right: 28px;
+  bottom: 28px;
+  z-index: 2;
+  color: #ffffff;
+}
+
+.card-title {
+  font-size: 32px;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.card-subtitle {
+  font-size: 18px;
+  color: #d1d5db;
+}
